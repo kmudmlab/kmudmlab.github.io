@@ -21,7 +21,7 @@ description: "모델 압축, 멀티모달·그래프 표현학습, 대규모 유
       <div>
         <h3 class="question">큰 AI 모델을 더 적은 메모리로 활용할 수 있을까요?</h3>
         <p class="description">학습된 모델을 적은 비트로 표현하면서 정확도 저하를 줄이는 양자화 기법을 연구합니다. 압축 과정에서 모델의 정보를 보존하고, 정확도와 메모리 사용량을 함께 고려하는 알고리즘을 개발합니다.</p>
-        <div class="papers"><h4>대표 연구</h4><ul><li><span class="paper-name">EPTQ</span><span class="venue">CIKM 2026 <span class="forthcoming">게재 예정</span></span></li></ul></div>
+        <div class="papers"><h4>대표 연구</h4><ul><li><a class="paper-name" href="https://doi.org/10.1145/3799682.3841056" aria-label="EPTQ 논문">EPTQ ↗</a><span class="venue">CIKM 2026</span></li></ul></div>
       </div>
     </section>
     <section class="research-area" id="representation" aria-labelledby="representation-title">
@@ -29,7 +29,7 @@ description: "모델 압축, 멀티모달·그래프 표현학습, 대규모 유
       <div>
         <h3 class="question">영상, 텍스트, 그래프에 담긴 서로 다른 정보를 어떻게 연결할까요?</h3>
         <p class="description">여러 형태의 데이터가 가진 의미와 구조를 함께 반영하는 표현을 학습합니다. 기상위성 영상과 기상 문서, 분자 구조와 텍스트를 연결하여 검색과 예측에 유용한 정보를 추출합니다.</p>
-        <div class="papers"><h4>대표 연구</h4><ul><li><span class="paper-name">S3-Prompt</span><span class="venue">CIKM 2026 <span class="forthcoming">게재 예정</span></span></li><li><span class="paper-name">COSMO</span><span class="venue">IEEE Access 2026</span></li></ul></div>
+        <div class="papers"><h4>대표 연구</h4><ul><li><a class="paper-name" href="https://doi.org/10.1145/3799682.3841121" aria-label="S3-Prompt 논문">S3-Prompt ↗</a><span class="venue">CIKM 2026</span></li><li><a class="paper-name" href="https://ieeexplore.ieee.org/document/11558279" aria-label="COSMO 논문">COSMO ↗</a><span class="venue">IEEE Access 2026</span></li></ul></div>
       </div>
     </section>
     <section class="research-area" id="similarity-search" aria-labelledby="similarity-title">
@@ -37,7 +37,7 @@ description: "모델 압축, 멀티모달·그래프 표현학습, 대규모 유
       <div>
         <h3 class="question">방대한 데이터에서 원하는 조건에 맞는 유사 사례를 빠르게 찾을 수 있을까요?</h3>
         <p class="description">데이터를 비교하기 위한 표현부터 빠른 탐색을 위한 색인까지, 검색 과정 전반을 연구합니다. 시간·속성 조건을 반영하는 벡터 검색과 관심 영역·시간적 변화를 고려하는 위성영상 검색을 다룹니다.</p>
-        <div class="papers"><h4>대표 연구</h4><ul><li><a class="paper-name" href="https://dl.acm.org/doi/pdf/10.1145/3789265" aria-label="MBI 논문">MBI ↗</a><span class="venue">TKDD 2026</span></li><li><span class="paper-name">FRAME</span><span class="venue">IEEE Access 2026</span></li><li><a class="paper-name" href="https://dl.acm.org/doi/pdf/10.1145/3711896.3737263" aria-label="SkySearch 논문">SkySearch ↗</a><span class="venue">KDD 2025</span></li></ul></div>
+        <div class="papers"><h4>대표 연구</h4><ul><li><a class="paper-name" href="https://dl.acm.org/doi/pdf/10.1145/3789265" aria-label="MBI 논문">MBI ↗</a><span class="venue">TKDD 2026</span></li><li><a class="paper-name" href="https://doi.org/10.1109/ACCESS.2026.3755103" aria-label="RaP-Weather 논문">RaP-Weather ↗</a><span class="venue">IEEE Access 2026</span></li><li><a class="paper-name" href="https://doi.org/10.1109/ACCESS.2026.3733715" aria-label="FRAME 논문">FRAME ↗</a><span class="venue">IEEE Access 2026</span></li><li><a class="paper-name" href="https://dl.acm.org/doi/pdf/10.1145/3711896.3737263" aria-label="SkySearch 논문">SkySearch ↗</a><span class="venue">KDD 2025</span></li></ul></div>
       </div>
     </section>
     <section class="research-area" id="graph-mining" aria-labelledby="graph-title">
