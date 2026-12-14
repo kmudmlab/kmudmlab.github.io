@@ -245,15 +245,19 @@
   title:
     en: Heterophilic Graph Neural Network Enhancement using K-NN Graphs and Label
       Propagation
-    ko: K-NN 그래프와 라벨 전파를 이용한 이질적 그래프 신경망 성능 강화
+    ko: K-NN 그래프와 라벨 전파를 이용한 이질적 그래프 신경망 성능 강화 방법 및 장치
   application:
     number: '1020240045739'
     date: 2024.04.04
+  registration:
+    number: '1030550720000'
+    date: 2026.11.24
   inventors:
   - 박하명
   - 박현석
   - 김병연
   applicant: 국민대학교산학협력단
+  doi: https://doi.org/10.8080/1020240045739
   year: 2024
 - type: international_conference
   title: Efficient Distributed Approximate k-Nearest Neighbor Graph Construction by
